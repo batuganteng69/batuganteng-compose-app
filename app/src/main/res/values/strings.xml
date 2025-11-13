@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BatuGanteng App</string>
+    <string name="settings">Setelan</string>
+    <string name="quit">Keluar</string>
+</resources>
